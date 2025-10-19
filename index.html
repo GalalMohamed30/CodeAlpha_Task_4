@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeAlpha Task 4 - Music Player</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="player">
+        <h2>My Music Player</h2>
+        <img id="cover" src="img/" alt="cover" />
+        <h3 id="title">Song Title</h3>
+        <audio id="audio" src=""></audio>
+
+        <div class="controls">
+            <button id="prev">
+                <img src="img/prev-svgrepo-com 1.svg" alt="prev-svgrepo" loading="lazy">
+            </button>
+            <button id="play">
+                <img src="img/music-player-circle-svgrepo-com.svg" loading="lazy" alt="music-player" id="playIcon">
+            </button>
+            <button id="next">
+                <img src="img/next-svgrepo-com.svg" alt="next-svgrepo" loading="lazy">
+            </button>
+        </div>
+
+        <input type="range" id="progress" value="0" />
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
